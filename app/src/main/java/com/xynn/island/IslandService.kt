@@ -91,8 +91,8 @@ class IslandService : AccessibilityService() {
         val p = prefs()
         params.width = dp(if (expanded) maxOf(p.getInt("width", 120), 260) else p.getInt("width", 120))
         params.height = dp(if (expanded) maxOf(p.getInt("height", 32), 44) else p.getInt("height", 32))
-        params.x = p.getInt("x", 0)
-        params.y = dp(p.getInt("y", 24))
+        params.x = 0
+        params.y = dp(8)
         if (::wm.isInitialized && pill.parent != null) wm.updateViewLayout(pill, params)
     }
 
