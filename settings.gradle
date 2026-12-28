@@ -1,4 +1,5 @@
-pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+pluginManagement { repositories { google(); mavenCentral()
+        maven { url 'https://api.xposed.info/' }; gradlePluginPortal() } }
 dependencyResolutionManagement { repositories { google(); mavenCentral() } }
 rootProject.name = "FrostIsland"
 include ':app'
